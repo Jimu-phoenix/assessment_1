@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI calculator</title>
+</head>
+<body>
+    
+
+    <form id="myform">
+        <label for="weight">Weight(kg)</label>
+        <input type="number" name="weight" placeholder="e.g 50">
+        <label for="height">Height(m)</label>
+        <input type="text" name="height" placeholder="e.g 1.2">
+        <button type="submit">Calculate</button>
+    </form>
+
+</body>
+
+    <script>
+        let myform = document.getElementById('myform');
+        
+        myform.addEventListener('submit', (e) => {
+            e.preventDefault()
+            let m = e.target.weight.value;
+            let h = e.target.height.value;
+
+
+            
+            // if(!h.isNumeric()){
+            //     alert("Please Enter a Number for Height");
+            //     e.target.weight.value = 0;
+            //     e.target.height.value = 0;
+            // }
+            
+            let BMI = m / h;
+            
+
+            alert(`Your BMI is: ${BMI}`);
+            e.target.weight.value = 0;
+            e.target.height.value = 0;
+
+        })
+    </script>
+
+</html>
