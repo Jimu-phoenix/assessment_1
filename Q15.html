@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Updating</title>
+</head>
+<body>
+    <h1 id="title">Main Title Before Changing</h1>
+    <p id="para">Paragraph before changning</p>
+</body>
+
+    <script>
+        let title = document.getElementById('title');
+        let para = document.getElementById('para');
+
+        setTimeout(() => {
+            title.innerText = "Changed after 3 seconds"
+            para.innerText = "Changed after 3 seconds as well"
+        }, 3000)
+    </script>
+
+</html>
